@@ -23,17 +23,17 @@ Safety rules:
 ```bash
 python3 agent.py --demo
 ```
-Demo mode swaps Claude for a fake model in `demo_model.py` that follows fixed rules. It's free and needs nothing installed, so you can watch the loop, the tools, the retries and the approval step. It is **not** a real AI: for that, use the steps below.
+Demo mode swaps Claude for a fake model in `demo_model.py` that follows fixed rules. It's free and needs only Python 3 (no packages, no key), so you can watch the loop, the tools, the retries and the approval step. It is **not** a real AI: for that, use the steps below.
 
 ## Run it with Claude (step by step, macOS / Linux)
 
-**You need:** Python 3.9 or newer, and an Anthropic API key.
+**You need:** Python 3.10 or newer (the Anthropic SDK requires it), and an Anthropic API key.
 
 **1. Check Python**
 ```bash
 python3 --version
 ```
-If it prints `Python 3.9` or higher, you're ready. If not, install Python from python.org.
+If it prints `Python 3.10` or higher, you're ready. If not, install Python from python.org.
 
 **2. Open this folder in the terminal**
 ```bash
@@ -84,6 +84,9 @@ Open `agent.py`, set `SIMULATE_OUTAGE = True`, and run it again. Luis's calendar
 | `Stopped: step limit reached.` | The agent hit `MAX_STEPS`: that's the stop condition working. Run it again or raise the limit. |
 
 ## Watch the series
-1. DNL-001 · AI Agents: How They Actually Work
-2. DNL-002 · Build Your First AI Agent
+1. [DNL-001 · AI Agents: How They Actually Work](https://www.youtube.com/watch?v=tItYfrilU8g)
+2. DNL-002 · Build Your First AI Agent (premieres Dec 17, 2026 on [@DaniNextLabs](https://www.youtube.com/@DaniNextLabs))
+
+## License
+MIT: use it, change it, learn from it. See [LICENSE](LICENSE).
 
