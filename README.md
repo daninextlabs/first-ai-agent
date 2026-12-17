@@ -1,7 +1,7 @@
 # Build Your First AI Agent — DaniNextLabs DNL-002
 
 A meeting-scheduler AI agent in plain Python and the Anthropic SDK: no framework.
-It's the code from the video **DNL-002 · Build Your First AI Agent** on [@DaniNextLabs](https://www.youtube.com/@DaniNextLabs).
+It's the code from the video [**DNL-002 · Build Your First AI Agent**](https://youtu.be/XNAgT0GuXsg) on [@DaniNextLabs](https://www.youtube.com/@DaniNextLabs).
 
 It finds a 30-minute slot for three people, then asks you before sending the invite.
 
@@ -85,7 +85,7 @@ Open `agent.py`, set `SIMULATE_OUTAGE = True`, and run it again. Luis's calendar
 
 ## Watch the series
 1. [DNL-001 · AI Agents: How They Actually Work](https://www.youtube.com/watch?v=tItYfrilU8g)
-2. DNL-002 · Build Your First AI Agent (premieres Dec 17, 2026 on [@DaniNextLabs](https://www.youtube.com/@DaniNextLabs))
+2. [DNL-002 · Build Your First AI Agent](https://youtu.be/XNAgT0GuXsg)
 
 ## License
 MIT: use it, change it, learn from it. See [LICENSE](LICENSE).
